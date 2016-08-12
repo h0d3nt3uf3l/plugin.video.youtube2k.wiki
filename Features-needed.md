@@ -3,7 +3,6 @@
 - Implement inputstream.mpd
 - create a playlist in youtube
 - after a video is loaded playback the automated mix created by youtube
--
 
 ("collaborator")
 - "Feature requests"
