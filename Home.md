@@ -15,7 +15,7 @@ Programming Rules:
 - If you work on a part of this plugin, write it in the associated WikiPage here on GitHub
   * If there is no WikiPage, create one. Index it on this page too.
 - Try to commit every change on the code in GitHub.
-- Keep the folder-structure in mind (create it in the next few days)
+- Keep the folder-structure in mind
 - Give your variables accurate names (no i, k, l, var, str)
   * Prefix your variables followed prefixes, s for string, i for integer, c for char.. (eg. icounter, svideotitle,..)
 - Use docstrings. At least write one sentence describing what the class/method/function does, ideally
