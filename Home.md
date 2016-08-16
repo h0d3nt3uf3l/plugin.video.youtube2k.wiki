@@ -18,6 +18,7 @@ Programming Rules:
 - Keep the folder-structure in mind
 - Give your variables accurate names (no i, k, l, var, str)
   * Prefix your variables followed prefixes, s for string, i for integer, c for char.. (eg. icounter, svideotitle,..)
+- Follow [PEP8](https://www.python.org/dev/peps/pep-0008/). Most importantly use 4 spaces to indent, as these are functional in python.
 - Use docstrings. At least write one sentence describing what the class/method/function does, ideally
   document arguments, member variables... too (see [Example Google Style Python Docstrings](http://sphinxcontrib-napoleon.readthedocs.io/en/latest/example_google.html) for an example and infos).
 - Try to get your Code working! E.g. Don't commit an incomplete function to avoid errors in the next code.
